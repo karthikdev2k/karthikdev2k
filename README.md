@@ -1,16 +1,28 @@
-## Hi there 👋
+# Karthik Venkatesan
 
-<!--
-**karthikdev2k/karthikdev2k** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**DevSecOps Consultant → GenAI Application Engineer** | AWS Certified Solutions Architect | Chennai, India
 
-Here are some ideas to get you started:
+27 years in IT, including 14 in DevSecOps and 7 on AWS, building secure, automated delivery platforms
+for global teams. I'm now applying that production and security mindset to GenAI: RAG, agents and
+MCP tooling that are safe to run inside an enterprise.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔭 Currently building
+**Secure Internal Document Assistant** (in progress): RAG on AWS Bedrock with OpenSearch Serverless,
+MCP tool servers, scoped IAM roles, Secrets Manager, Bedrock Guardrails and CloudWatch dashboards.
+→ [Repository](<capstone-repo-url>)
+
+## 🎯 Focus areas
+- GenAI applications and agents on AWS Bedrock (Python, LangChain, LangGraph)
+- RAG and vector search
+- Guardrails, secrets management and least-privilege IAM for LLM apps
+- Evaluation and observability (LangSmith / Langfuse / CloudWatch)
+
+## 🛡️ Background I bring
+Shift-left security (Veracode, HashiCorp Vault, Legit Security), Terraform-based IaC,
+containerized microservices on ECS/Lambda, CI/CD at enterprise scale.
+
+## 🎓 Certifications
+AWS Certified Solutions Architect – Associate · Claude Certified Associate (Foundations) ·
+
+## 📫 Connect
+[Portfolio](https://github.com/karthikdev2k/karthikdev2k) · [LinkedIn](https://www.linkedin.com/in/karthikvenk) · karthik.venkatesan@gmail.com
